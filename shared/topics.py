@@ -29,11 +29,12 @@ class ComponentTopics:
     """Топики для компонентов дрона."""
 
     DUMMY_COMPONENT = "components.dummy_component"
+    AUTOPILOT = "components.autopilot"
 
     @classmethod
     def all(cls) -> list:
         """Возвращает список всех топиков компонентов."""
-        return [cls.DUMMY_COMPONENT]
+        return [cls.DUMMY_COMPONENT, cls.AUTOPILOT]
 
 
 # ============================================================================
@@ -55,4 +56,14 @@ class DummyComponentActions:
     """Действия для dummy компонента."""
     ECHO = "echo"
     INCREMENT = "increment"
+    GET_STATE = "get_state"
+
+
+# ============================================================================
+# Actions для autopilot компонента
+# ============================================================================
+
+class AutopilotActions:
+    """Действия для компонента автопилота."""
+    BUOY = "buoy"
     GET_STATE = "get_state"
